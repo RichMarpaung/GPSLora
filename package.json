@@ -1,0 +1,30 @@
+{
+  "name": "gps",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:client": "vite",
+    "dev:server": "nodemon server.js",
+    "dev": "concurrently -k -n client,server -c auto \"npm:dev:client\" \"npm:dev:server\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "leaflet": "^1.9.4",
+    "leaflet-draw": "^1.0.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "twilio": "^5.10.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10",
+    "vite": "^5.4.20"
+  }
+}
